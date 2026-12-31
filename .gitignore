@@ -1,0 +1,34 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+dist/
+
+# IDE and system
+.DS_Store
+.vscode/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Uploaded PDFs and generated data
+backend/data/
+uploads/
+cat .gitignore
+git status
+
+# PDF documents
+*.pdf
+
+# FAISS generated index
+faiss_index/
